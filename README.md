@@ -371,7 +371,7 @@ deepspeed train_rl.py \
 
 - **VirusShare**: [https://virusshare.com/about](https://virusshare.com/about)
 - **VisUnpack**: [https://arxiv.org/pdf/2501.06071v1](https://arxiv.org/pdf/2501.06071v1)
-- **PowerEdge-ATTACK**: 由于工业电力基础设施的敏感性和严格的企业数据保护政策，该数据集包含专有和隐私敏感信息，因此无法公开发布。
+- **PowerEdge-ATTACK**: 由于工业电力基础设施的敏感性和严格的企业数据保护政策，该数据集包含专有和隐私敏感信息，因此无法公开发布。如有需要可联系通讯作者授权。
 
 预处理后的数据存储在 `datasets/` 目录下。
 
@@ -491,8 +491,7 @@ deepspeed train_rl.py \
 
 如有问题或建议，请通过以下方式联系：
 
-- 提交Issue: [GitHub Issues](https://github.com/your-repo/issues)
-- 邮箱: your-email@example.com
+- 邮箱: xumingjie@sgepri.sgcc.com.cn
 
 ## 致谢
 
